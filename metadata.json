@@ -1,0 +1,5 @@
+{
+  "name": "Sourire & Santé - Cabinet Dentaire",
+  "description": "Une landing page moderne et accueillante pour un cabinet dentaire professionnel.",
+  "requestFramePermissions": ["geolocation"]
+}
